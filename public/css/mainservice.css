@@ -1,0 +1,121 @@
+:root {
+    /* Primary Brand Colors */
+    --primary: #1d4ed8;
+    --primary-light: #3b82f6;
+    --primary-dark1: #0a2a63;
+
+    /* Neutral Colors */
+    --text-dark: #0f172a;
+    --text: #1e293b;
+
+    /* Background */
+    --background: #ffffff;
+    --background-light: #f8fafc;
+
+    /* Borders / Shadows */
+    --border: #e2e8f0;
+    --shadow: rgba(0, 0, 0, 0.15);
+
+    /* Buttons */
+    --btn-primary: var(--primary);
+    --btn-primary-hover: var(--primary-light);
+}
+.title-formation{
+  text-align: center;
+  color:white; 
+}
+/* Reset & Base */
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+body { background: var(--background); color: var(--text-dark); line-height: 1.6; margin-top: 10rem; }
+h1 { font-size: 36px; color: var(--primary); margin-bottom: 20px; }
+h2 { font-size: 28px; margin-top: 40px; margin-bottom: 20px; color: var(--primary-dark1); }
+h3, h4 { font-size: 20px; margin-top: 25px; margin-bottom: 12px; color: var(--primary); }
+p { margin-bottom: 15px; color: var(--text); }
+ul { list-style-type: disc; margin-left: 20px; margin-bottom: 20px; }
+ul li { margin-bottom: 8px; }
+
+/* Training Cards */
+.training-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+    margin: 40px 0;
+}
+.training-cards .card {
+    flex: 1 1 calc(25% - 20px);
+    background: var(--background-light);
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px var(--shadow);
+    transition: transform 0.3s ease;
+}
+.training-cards .card:hover {
+    transform: translateY(-5px);
+}
+.training-cards .card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+.training-cards .card h3 {
+    font-size: 18px;
+    color: var(--primary-dark1);
+}
+
+/* FAQ Section */
+.faq-section { margin-top: 60px; }
+.faq-section h2 { margin-bottom: 30px; }
+.faq-section .faq-item { margin-bottom: 25px; }
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .training-cards .card {
+        flex: 1 1 calc(48% - 20px);
+    }
+}
+
+@media (max-width: 768px) {
+    body { padding: 10px; }
+
+    h1 { font-size: 28px; }
+    h2 { font-size: 24px; }
+    h3, h4 { font-size: 18px; }
+
+    .training-cards {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center; /* ✅ CENTER cards */
+    }
+
+    .training-cards .card {
+        flex: none;
+        width: 100%;
+        max-width: 360px; /* ✅ keeps card centered */
+    }
+}
+
+@media (max-width: 480px) {
+    h1 { font-size: 24px; }
+    h2 { font-size: 20px; }
+    h3, h4 { font-size: 16px; }
+}
+.formation-page{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+/* ============================= */
+/* ============================= */
+/* ============================= */
+/* ============================= */
+nav {
+    width: 100%;       
+    position: fixed;  
+    top: 0;
+    left: 0;
+    background-color: #1d4ed8; 
+    color: #fff;
+    z-index: 1000;
+    padding: 15px 0;
+}

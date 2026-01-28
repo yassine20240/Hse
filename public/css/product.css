@@ -1,0 +1,212 @@
+body {
+    background-color: #f8f9fa;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Product page layout */
+.product-page {
+    display: flex;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 8rem auto 2rem auto;
+    padding: 2rem;
+}
+
+/* Image Wrapper */
+.product-image-wrapper {
+    flex: 0 0 480px;
+    position: sticky;
+    top: 140px; /* ستبقى الصورة ثابتة أثناء التمرير */
+}
+
+.product-image-wrapper img {
+    width: 100%;
+    background: #fff;
+    padding: 1rem;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* Product Info */
+.product-info {
+    flex: 1;
+    max-width: 600px;
+}
+
+/* Rating */
+.product-rating {
+    margin-bottom: 1rem;
+}
+
+.star {
+    font-size: 1.2rem;
+    color: #ccc;
+}
+
+.star.filled {
+    color: #f1c40f;
+}
+
+.rating-count {
+    margin-left: .5rem;
+    color: #555;
+}
+
+/* Titles */
+.product-info h1 {
+    font-size: 2.4rem;
+    margin-bottom: 0.5rem;
+}
+
+.product-info h2 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+/* Accordion */
+.accordion {
+    border-top: 1px solid #ddd;
+}
+
+.accordion-item {
+    border-bottom: 1px solid #ddd;
+}
+
+.accordion-header {
+    width: 100%;
+    background: #f1f3f5;
+    border: none;
+    padding: 1rem;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+    padding: 0 1rem;
+}
+
+.accordion-content p {
+    padding: 1rem 0;
+    color: #555;
+}
+
+.accordion-item.active .accordion-content {
+    max-height: 500px;
+}
+
+.icon {
+    transition: transform 0.3s;
+}
+
+.accordion-item.active .icon {
+    transform: rotate(45deg);
+}
+
+/* Buy Now Button */
+.product-actions {
+    margin-top: 2rem;
+}
+
+.btn-add-cart {
+    background: #0d6efd;
+    color: #fff;
+    padding: .7rem 2rem;
+    border: none;
+    cursor: pointer;
+}
+
+/* Buy Form */
+.buy-form-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+    z-index: 999;
+}
+
+.buy-form {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 400px;
+    height: 100%;
+    background: #fff;
+    padding: 30px;
+    box-shadow: -4px 0 15px rgba(0,0,0,0.2);
+    transition: 0.4s ease;
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+.buy-form.active {
+    right: 0;
+}
+
+.buy-form-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 28px;
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    cursor: pointer;
+}
+
+.buy-form h2 {
+    margin-bottom: 20px;
+}
+
+.buy-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.buy-form input,
+.buy-form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    width: 100%;
+}
+
+.buy-form textarea {
+    resize: none;
+    height: 80px;
+}
+
+.buy-form button[type="submit"] {
+    background: #1d4ed8;
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .product-page {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product-image-wrapper {
+        position: relative;
+        top: 0;
+        width: 100%;
+    }
+}
