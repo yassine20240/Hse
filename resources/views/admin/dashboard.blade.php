@@ -176,29 +176,14 @@ tr:nth-child(even) {
             <thead>
                 <tr>
                     <th>Category Name</th>
-                    <th>Actions</th>
+                    
                 </tr>
             </thead>
             <tbody>
                 @foreach($categories as $category)
                 <tr>
                     <td>{{ $category->name }}</td>
-                    <td>
-                        <button class="btn btn-edit"
-                            onclick="editCategory({{ $category->id }}, '{{ $category->name }}')">
-                            Edit
-                        </button>
-<!-- 
-                        <form action="{{ route('admin.categories.destroy', $category->id) }}"
-                              method="POST" style="display:inline;">
-                            @csrf
-                            @method('DELETE')
-                            <button class="btn btn-delete"
-                                onclick="return confirm('Delete this category?')">
-                                Delete
-                            </button>
-                        </form> -->
-                    </td>
+                     
                 </tr>
                 @endforeach
             </tbody>

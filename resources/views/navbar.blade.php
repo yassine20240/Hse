@@ -60,7 +60,7 @@
          
         <div class="div_added">
             <div class="language">
-                <p>+212 661-888570 </p>
+                <p>+212.718080402</p>
                 <i class="fa-solid fa-globe"></i>
                 <form action="{{ route('change.language') }}" method="POST">
                     @csrf

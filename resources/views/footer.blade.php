@@ -33,12 +33,13 @@
         <!-- Contact -->
         <div class="footer-contact">
             <h4>{{ __('site.footer_contact_title') }}</h4>
-            <p>📍 {{ __('site.footer_contact_address') }}</p>
+            <p> {{ __('site.footer_contact_address') }}</p>
             <p>📧 <a href="mailto:{{ __('site.footer_contact_email') }}">
-                {{ __('site.footer_contact_email') }}</a>
+                expertshse@gmail.com
+            </a>
             </p>
-            <p>📞 <a href="tel:++212 661-888570">
-                {{ __('site.footer_contact_phone') }}</a>
+            <p>📞 <a href="#">
+                +212.718080402</a>
             </p>
         </div>
 
@@ -65,7 +66,7 @@
 
     <!-- Bottom -->
     <div class="footer-bottom">
-        &copy; 2025 {{ __('site.footer_copyright') }}
+    developed by    &copy;  yassinekhalis20@gmail.com
     </div>
 
 </footer>

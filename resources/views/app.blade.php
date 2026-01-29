@@ -168,7 +168,7 @@
     <div class="ct-icon"><i class="fas fa-phone-alt"></i></div>
     <div>
         <h4>Call Us</h4>
-        <p>+212 661-888570</p>
+        <p>+212.718080402</p>
     </div>
 </div>
 
@@ -235,7 +235,7 @@ function sendWhatsAppMessage() {
     var subject = document.getElementById("subject").value;
     var message = document.getElementById("message").value;
 
-    var phoneNumber = "212674857790"; // <-- YOUR WhatsApp number (country code, no +)
+    var phoneNumber = "+212.718080402"; // <-- YOUR WhatsApp number (country code, no +)
 
     var whatsappMessage =
         "📩 *New Contact Message*%0A%0A" +

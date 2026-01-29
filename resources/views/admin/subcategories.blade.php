@@ -91,7 +91,7 @@ table th { background:var(--primary); color:white; text-align:left; }
                 <tr>
                     <th>Main Category</th>
                     <th>Subcategory Name</th>
-                    <th>Actions</th>
+               
                 </tr>
             </thead>
             <tbody>
@@ -99,19 +99,7 @@ table th { background:var(--primary); color:white; text-align:left; }
                     <tr>
                         <td>{{ $sub->category->name }}</td>
                         <td>{{ $sub->name }}</td>
-                        <td>
-                            <button type="button"
-                                    onclick="editSubcategory({{ $sub->id }}, '{{ $sub->name }}', {{ $sub->category_id }})"
-                                    style="background:var(--secondary-light);color:white;padding:5px 10px;border:none;cursor:pointer;">
-                                Edit
-                            </button>
-
-                            <form action="{{ route('admin.subcategories.destroy', $sub->id ) }}" method="POST" style="display:inline;" class="delete-form">
-                                @csrf
-                                @method('DELETE')
-                                <button class="btn-delete" type="submit">Delete</button>
-                            </form>
-                        </td>
+                        
                     </tr>
                 @endforeach
             </tbody>
